@@ -1,0 +1,44 @@
+/*RAIZ*/
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-around;
+}
+header img {
+    width: 300px;
+}
+header ul{
+    display: flex ;
+    list-style-type: none  ;
+}
+header ul li{
+    padding: 0 5px;
+
+}
+main{
+    display: flex;
+    flex-direction: row;
+    padding: 25px;
+    margin: 20px;
+    background-color: bisque;
+    border-radius: 20px;
+
+;
+}
+
+main .image img {
+    height: 500px;
+  
+}
+main .texto {
+    padding: 5px;
+    font-size: 19px;
+}
